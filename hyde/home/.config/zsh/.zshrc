@@ -81,15 +81,18 @@ alias bitwarden='flatpak run com.bitwarden.desktop'
 alias discord='flatpak run com.discordapp.Discord'
 
 ###########################################################################
-## Filesystem
+## Filesystem Searching and Querying
 ###########################################################################
-alias du='du -sh'
+alias du='du -sh' # note: already uses binary prefixes
 
-alias  l='eza -a     --icons=auto --sort=name --group-directories-first'
-alias ls='eza -a -1  --icons=auto --sort=name --group-directories-first'
-alias ll='eza -alhSb --icons=auto --sort=name --group-directories-first'
-alias ld='eza -lhDSb --icons=auto --sort=name'
-alias lt='eza --tree --icons=auto --sort=name --group-directories-first'
+# note: ls/eza alises use binary prefixes
+alias  l='eza -a       --icons=auto --sort=name --group-directories-first'
+alias ls='eza -a -1    --icons=auto --sort=name --group-directories-first'
+alias ll='eza -lhSb -a --icons=auto --sort=name --group-directories-first'
+alias ld='eza -lhSb -D --icons=auto --sort=name'
+alias lt='eza --tree   --icons=auto --sort=name --group-directories-first'
+
+#alias grep='grep -irI --exclude-dir=git'
 
 ###########################################################################
 ## Navigation

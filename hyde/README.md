@@ -1,5 +1,7 @@
 # HyDE Arch Dotfiles
 
+Understand that these selections were made with my own personal preferences and usage patterns in mind. Don't blindly copy it.
+
 ## Setup
 
 - Install Arch using `archinstall`
@@ -9,13 +11,18 @@
   - Selections:
 - Run `install.sh`
 
+## Post-Install Configuration
+
+(This section may include things that should have been configured early during the installation)
+
+- Configure ZRAM to use half of RAM and SSD-backed swap to use 16GiB
+
 ## Todo
 
 - more detailed required setup steps
 - font selection
-- bash to zsh configs
 - vim-style wm keybinds
-- keep /etc/pacman.conf?
+- track /etc/pacman.conf?
 
 ## Resources
 
