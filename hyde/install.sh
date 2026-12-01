@@ -63,6 +63,7 @@ main() {
     configure_tmux_dotfiles
     configure_gdb_dotfiles
     configure_cgdb_dotfiles
+    configure_htop_dotfiles
 
     # Finish
     printf '[DONE] All done.\n'
@@ -241,6 +242,11 @@ configure_cgdb_dotfiles() {
     mkdir -p "$HOME"/.cgdb
     _create_symlink "$DOTS_DIR/hyde/home/.cgdb/cgdbrc" "$HOME/.cgdb/cgdbrc"
     printf '[DONE] Finished configuring CGDB dotfiles.\n'
+}
+configure_htop_dotfiles() {
+    printf '[NEXT] Configuring htop dotfiles.\n'
+    _create_symlink "$DOTS_DIR/hyde/home/.config/htop/htoprc" "$HOME/.config/htop/htoprc"
+    printf '[DONE] Finished configuring htop dotfiles.\n'
 }
 
 ######################################################################
