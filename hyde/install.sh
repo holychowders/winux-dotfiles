@@ -23,7 +23,7 @@ PACMAN_PACKAGES=(
     qemu-desktop libvirt virt-manager dnsmasq iptables-nft edk2-ovmf swtpm # Virtualization
 
     lynis arch-audit clamav # Security
-    yazi neovim tmux trash-cli man-db man-pages moreutils steam ffmpeg btop nvtop # Misc
+    yazi neovim tmux trash-cli man-db man-pages moreutils steam ffmpeg btop nvtop yt-dlp python-curl_cffi mpv # Misc
     npm cargo-binstall flatpak # Package managers
 )
 
@@ -64,6 +64,8 @@ main() {
     configure_gdb_dotfiles
     configure_cgdb_dotfiles
     configure_htop_dotfiles
+    configure_yt_dlp_dotfiles
+    configure_mpv_dotfiles
 
     # Finish
     printf '[DONE] All done.\n'
@@ -245,8 +247,21 @@ configure_cgdb_dotfiles() {
 }
 configure_htop_dotfiles() {
     printf '[NEXT] Configuring htop dotfiles.\n'
+    mkdir -p "$HOME"/.config/htop
     _create_symlink "$DOTS_DIR/hyde/home/.config/htop/htoprc" "$HOME/.config/htop/htoprc"
     printf '[DONE] Finished configuring htop dotfiles.\n'
+}
+configure_yt_dlp_dotfiles() {
+    printf '[NEXT] Configuring yt-dlp dotfiles.\n'
+    mkdir -p "$HOME"/.config/yt-dlp
+    _create_symlink "$DOTS_DIR/hyde/home/.config/yt-dlp/config" "$HOME/.config/yt-dlp/config"
+    printf '[DONE] Finished configuring yt-dlp dotfiles.\n'
+}
+configure_mpv_dotfiles() {
+    printf '[NEXT] Configuring mpv dotfiles.\n'
+    mkdir -p "$HOME"/.config/mpv
+    _create_symlink "$DOTS_DIR/hyde/home/.config/mpv" "$HOME/.config/mpv"
+    printf '[DONE] Finished configuring mpv dotfiles.\n'
 }
 
 ######################################################################
