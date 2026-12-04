@@ -88,9 +88,9 @@ alias du='du -sh' # note: already uses binary prefixes
 
 # note: ls/eza alises use binary prefixes
 alias  l='eza -a       --icons=auto --sort=name --group-directories-first'
-alias lc='eza -a       --icons=auto --sort=name --group-directories-first --sort=created'
 alias ls='eza -a -1    --icons=auto --sort=name --group-directories-first'
 alias ll='eza -lhSb -a --icons=auto --sort=name --group-directories-first'
+alias lc='eza -lhSb -a --icons=auto --sort=name --group-directories-first --sort=created'
 alias ld='eza -lhSb -D --icons=auto --sort=name'
 alias lt='eza --tree   --icons=auto --sort=name --group-directories-first'
 
@@ -150,3 +150,14 @@ alias gll='git log --oneline'
 
 alias grs='git reset --soft HEAD~1'
 alias gri='git rebase -i HEAD~5'
+
+###########################################################################
+## Functions
+###########################################################################
+notify() {
+    "$@"
+    local last_status=$?
+    #notify-send "Finished ($last_status)" "\n$*"
+    notify-send "Exit w/code $last_status" "\n$*"
+    return "$last_status"
+}

@@ -35,9 +35,9 @@
 --sleep-interval 1
 
 # Archive management
---no-overwrites
---no-post-overwrites
---break-on-existing
+#--no-overwrites
+#--no-post-overwrites
+#--break-on-existing
 
 --download-archive "~/docs/yt/downloaded.txt"
 -P "${HOME}/docs/yt/archive"

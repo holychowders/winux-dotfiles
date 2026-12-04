@@ -23,7 +23,8 @@ PACMAN_PACKAGES=(
     qemu-desktop libvirt virt-manager dnsmasq iptables-nft edk2-ovmf swtpm # Virtualization
 
     lynis arch-audit clamav # Security
-    yazi neovim tmux trash-cli man-db man-pages moreutils steam ffmpeg btop nvtop yt-dlp python-curl_cffi mpv # Misc
+    yazi neovim tmux trash-cli man-db man-pages moreutils steam btop nvtop # Misc
+    ffmpeg yt-dlp python-curl_cffi mpv qbittorrent kiwix-desktop # misc: media
     npm cargo-binstall flatpak # Package managers
 )
 
