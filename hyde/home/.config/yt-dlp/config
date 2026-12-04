@@ -24,10 +24,10 @@
 --embed-thumbnail
 
 # Subtitles
---write-subs
-#--write-auto-subs  # disabled due to rate-limiting errors
---sub-langs "en.*"
---embed-subs
+#--write-subs  # disabled due to eventual rate-limiting errors
+#--write-auto-subs  # disabled due to quick rate-limiting errors
+#--sub-langs "en.*"
+#--embed-subs
 
 # Rate limit mitigation
 #--sleep-requests 1  # wait between each extraction request
