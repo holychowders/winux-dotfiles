@@ -1,0 +1,84 @@
+$HOME/.config/kitty/theme.conf|killall -SIGUSR1 kitty
+
+##############################
+## MODIFIED BY HOLYCHOWDERS ##
+##############################
+
+# ## name:     Catppuccin Mocha 🌿
+# ## author:   Pocco81 (https://github.com/Pocco81)
+# ## license:  MIT
+# ## upstream: https://github.com/catppuccin/kitty/blob/main/mocha.conf
+# ## blurb:    Soothing pastel theme for the high-spirited!
+
+
+
+# The basic colors
+foreground              #FDF1CA
+background              #000000
+selection_foreground    #000000
+selection_background    #FDF1CA
+
+# Cursor colors
+cursor                  #FDF1CA
+cursor_text_color       #000000
+
+# URL underline color when hovering with mouse
+#url_color               #ff0000
+
+# Kitty window border colors
+active_border_color     #808080
+inactive_border_color   #000000
+bell_border_color       #FF0000
+
+# OS Window titlebar colors
+wayland_titlebar_color system
+macos_titlebar_color system
+
+# Tab bar colors
+active_tab_foreground   #FDF1CA
+active_tab_background   #202020
+inactive_tab_foreground #404040
+inactive_tab_background #202020
+tab_bar_background      #202020
+
+# Colors for marks (marked text in the terminal)
+mark1_foreground #FDF1CA
+mark1_background #000000
+mark2_foreground #FDF1CA
+mark2_background #000000
+mark3_foreground #FDF1CA
+mark3_background #000000
+
+# The 16 terminal colors
+
+# black
+color0 #0C0C0C
+color8 #9B947C
+
+# red
+color1 #E52221
+color9 #FF4224
+
+# green
+color2  #7EDD97
+color10 #91FFBC
+
+# yellow
+color3  #FFBC38
+color11 #FFD638
+
+# blue
+color4  #6BCFD4
+color12 #80F8FF
+
+# magenta
+color5  #D08EFF
+color13 #FFBEFD
+
+# cyan
+color6  #AAE3AE
+color14 #BEFFD3
+
+# white
+color7  #E1D2AB
+color15 #FDF1CA

@@ -22,9 +22,9 @@ PACMAN_PACKAGES=(
     cloc shellcheck shfmt stylua prettier taplo-cli # Formatters, linters, etc
     qemu-desktop libvirt virt-manager dnsmasq iptables-nft edk2-ovmf swtpm # Virtualization
 
-    lynis arch-audit clamav # Security
+    lynis arch-audit clamav wireshark-cli # Security
     yazi neovim tmux trash-cli man-db man-pages moreutils steam btop nvtop # Misc
-    ffmpeg yt-dlp python-curl_cffi mpv qbittorrent kiwix-desktop # misc: media
+    ffmpeg yt-dlp python-curl_cffi mpv qbittorrent kiwix-desktop # Misc: media
     npm cargo-binstall flatpak # Package managers
 )
 
@@ -169,8 +169,17 @@ configure_kitty_dotfiles() {
 }
 configure_hyde_dotfiles() {
     printf '[NEXT] Configuring HyDE dotfiles.\n'
-    local config='.config/hyde/config.toml'
-    _create_symlink "$DOTS_DIR/hyde/home/$config" "$HOME/$config"
+    local configs=(
+        '.config/hyde/config.toml'
+        '.config/hyde/themes/HolyChowders/hypr.theme'
+        '.config/hyde/themes/HolyChowders/kitty.theme'
+        '.config/hyde/themes/HolyChowders/rofi.theme'
+        '.config/hyde/themes/HolyChowders/waybar.theme'
+    )
+    local config
+    for config in "${configs[@]}"; do
+        _create_symlink "$DOTS_DIR/hyde/home/$config" "$HOME/$config"
+    done
     printf '[DONE] Finished configuring HyDE dotfiles.\n'
 }
 configure_hyprland_dotfiles() {
