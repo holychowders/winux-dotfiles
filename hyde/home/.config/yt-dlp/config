@@ -43,7 +43,7 @@
 -P "${HOME}/docs/yt/archive"
 #-o "%(channel_id)s/%(upload_date>%Y-%m-%d)s_%(title)s_[%(id)s].%(ext)s"
 #-o "%(channel)s_[%(channel_id)s]/%(upload_date>%Y-%m-%d)s_%(title)s_[%(id)s].%(ext)s"
--o "%(channel)s/%(title)s/video.%(ext)s"
+#-o "%(channel)s/%(title)s/video.%(ext)s"
 #--restrict-filenames
 
 -o "%(channel)s [%(channel_id)s]/%(title)s [%(id)s]/video.%(ext)s"

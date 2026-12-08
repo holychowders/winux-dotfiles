@@ -116,6 +116,7 @@ install_pacman_packages() {
     sudo pacman -S --needed --noconfirm -- "${PACMAN_PACKAGES[@]}"
     sudo systemctl enable --now libvirtd.socket
     rustup default stable
+    rustup toolchain install nightly-x86_64-unknown-linux-gnu
     printf '[DONE] Finished installing Pacman packages.\n'
 }
 install_cargo_packages() {
@@ -165,7 +166,6 @@ configure_kitty_dotfiles() {
     local config='.config/kitty/kitty.conf'
     _create_symlink "$DOTS_DIR/hyde/home/$config" "$HOME/$config"
     printf '[DONE] Finished configuring Kitty dotfiles.\n'
-    return $?
 }
 configure_hyde_dotfiles() {
     printf '[NEXT] Configuring HyDE dotfiles.\n'
